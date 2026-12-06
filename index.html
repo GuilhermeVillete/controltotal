@@ -72,8 +72,7 @@ footer{color:#6f7a84;font-size:13px;text-align:center;padding:28px 16px 40px}
         <h3>No computador que vai ser o servidor</h3>
         <p class="q">Faça uma vez só. Leva poucos minutos.</p>
         <ol>
-          <li>Clique em <b>Baixar ControlTotal</b>. No arquivo <code>ControlTotal.zip</code>, clique com o botão direito › <b>Extrair tudo</b>.</li>
-          <li>Na pasta extraída, dê dois cliques no <code>ControlTotal-Instalador.exe</code>. Não precisa instalar mais nada antes.</li>
+          <li>Clique em <b>Baixar ControlTotal</b> e dê dois cliques no <code>ControlTotal-Instalador.exe</code> que baixou. Não precisa instalar mais nada antes.</li>
           <li>Ele pergunta o <b>usuário e a senha do banco de dados</b> da loja (anote num lugar seguro) e os dados do <b>dono da loja</b> (nome, e-mail e senha de acesso).</li>
           <li>No dia a dia: dois cliques no atalho <b>ControlTotal</b>. Ele liga o servidor e abre o app.</li>
         </ol>
@@ -82,7 +81,7 @@ footer{color:#6f7a84;font-size:13px;text-align:center;padding:28px 16px 40px}
         <h3>Nos outros computadores da loja</h3>
         <p class="q">Só o app; os dados ficam no servidor.</p>
         <ol>
-          <li>Baixe <b>Só o app</b>, extraia o <code>ControlTotal-SoApp.zip</code> e dê dois cliques no <code>ControlTotal-App-Instalador.exe</code>.</li>
+          <li>Baixe <b>Só o app</b> e dê dois cliques no <code>ControlTotal-App-Instalador.exe</code>.</li>
           <li>Abra o atalho <b>ControlTotal</b> na Área de Trabalho.</li>
           <li>Embaixo do login, clique em <b>Servidor</b> e coloque o endereço que aparece na janela do servidor, ex.: <code>192.168.0.15:3000</code>.</li>
           <li>Entre com seu e-mail e senha. Na primeira vez em cada computador o sistema pede um código de 6 dígitos, que aparece na janela do servidor.</li>
@@ -107,10 +106,10 @@ footer{color:#6f7a84;font-size:13px;text-align:center;padding:28px 16px 40px}
 
   const itens = [
     {nome: 'Baixar o instalador', texto: 'Windows · tudo incluso (app, servidor e banco de dados). Dois cliques e ele instala, cria o usuário do banco e o dono da loja.', icone: ic.tela, selo: ['Windows', ''], principal: true,
-      link: `https://github.com/${REPO}/releases/latest/download/ControlTotal.zip`},
+      link: `https://github.com/${REPO}/releases/latest/download/ControlTotal-Instalador.exe`},
     {nome: 'Android', texto: 'Tela do vendedor no celular.', icone: ic.cel, selo: ['Em breve', 'breve'], link: ''},
     {nome: 'Só o app', texto: 'Instalador para os outros computadores da loja, que se ligam ao servidor pelo Wi-Fi.', icone: ic.servidor, selo: ['Caixas extras', 'req'],
-      link: `https://github.com/${REPO}/releases/latest/download/ControlTotal-SoApp.zip`},
+      link: `https://github.com/${REPO}/releases/latest/download/ControlTotal-App-Instalador.exe`},
     {nome: 'Manual', texto: 'Passo a passo da instalação.', icone: ic.livro, link: '#manual', interno: true}
   ];
 
